@@ -30,4 +30,4 @@ adb shell setprop debug.oculus.textureHeight 1920
 7. Remember, that you need to run these commands each time you power up your quest.
 
 8. Enjoy and please report if you DO see or not the improvement in clarity, i hope it's not snake oil.
-You should expect performance hit from this when using Virtual Desktop, but still the performance will be better, then using 3664 encode width in OculusDebugTool (Assuming you're using 5408x2736 resolution in Oculus App, and by the way, on high (or ultra, i don't remember) settings Virtual Desktop will switch to this resolution too)
+You should expect performance hit from this when using Virtual Desktop, but still the performance will sill be better, then using AirLink with 3664 encode width in OculusDebugTool (Assuming you're using 5408x2736 resolution in Oculus App, and by the way, on high (or ultra, i don't remember) settings Virtual Desktop will switch to this resolution too)
