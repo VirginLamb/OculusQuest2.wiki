@@ -5,6 +5,7 @@ But first, this is why i think that this *should* work - here's a 5 minute read:
 https://gamergen.com/tutoriels/quest-games-optimizer-optimize-your-games-and-your-headset-natively-325448-1
 It appears that due to lack of rendering power standalone apps are not able to output the image in full Quest 2's resolution and Virtual Desktop appears to be a victim to it too.
 Setting panel output back to native resolution seems to be the solution for that problem.
+For better quality use HEVK codec, for better latency - H.264.
 
 The guide itself:
 1. Open SideQuest.
