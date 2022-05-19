@@ -15,13 +15,19 @@ The guide itself:
 4. Here, click "Add New":
 ![sidequest-1](https://user-images.githubusercontent.com/105891835/169418662-b2b5041f-00a7-4a4c-be43-44b6f1a1f182.png)
 5. Add two new commands for fast executing:
- First one - 
- adb shell setprop debug.oculus.textureWidth 1832
- Second one - 
- adb shell setprop debug.oculus.textureHeight 1920
+
+First one - 
+
+adb shell setprop debug.oculus.textureWidth 1832
+
+Second one - 
+
+adb shell setprop debug.oculus.textureHeight 1920
+
 6. Apply the first one BEFORE the second one:
 ![sq2](https://user-images.githubusercontent.com/105891835/169419837-989388bd-ec4d-4fc8-bfc9-16099058fee5.png)
 
-7. Remember, that you need to run these command each time you power up your quest.
+7. Remember, that you need to run these commands each time you power up your quest.
+
 8. Enjoy and please report if you DO see or not the improvement in clarity, i hope it's not snake oil.
 You should expect performance hit from this when using Virtual Desktop, but still the performance will be better, then using 3664 encode width in OculusDebugTool (Assuming you're using 5408x2736 resolution in Oculus App, and by the way, on high (or ultra, i don't remember) settings Virtual Desktop will switch to this resolution too)
