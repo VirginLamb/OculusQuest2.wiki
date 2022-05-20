@@ -1,4 +1,4 @@
-# Welcome to the Quest 2 tinkering wiki!
+# Welcome to the Quest 2 tinkering wiki! UPDATE - There's no point in doing this, lmao
 
 Here i will try to explain how to make Virtual Desktop output the signal in Quest 2's native resolution.
 But first, this is why i think that this *should* work - here's a 5 minute read:
